@@ -1,0 +1,6 @@
+emp_id,store_id,name,role_primary,skills,employment_type,min_hours_week,max_hours_week,max_hours_day
+emp_01,store_101,Alex Chen,rx,"rx_certified,customer_service",FT,30,40,10
+emp_02,store_101,Jordan Smith,frontdesk,"cashier,customer_service",FT,32,40,8
+emp_03,store_101,Taylor Johnson,frontdesk,"cashier,stock",PT,10,28,6
+emp_04,store_102,Morgan Davis,rx,"rx_certified",FT,30,40,10
+emp_05,store_102,Casey Wilson,frontdesk,"cashier,customer_service",PT,15,25,8

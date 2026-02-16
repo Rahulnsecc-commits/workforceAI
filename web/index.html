@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorkforceAI - Nemotron-Powered Scheduling</title>
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/schedule.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div style="display: flex; align-items: center; justify-content: center; gap: 20px;">
+                <img src="assets/img/logo.svg" alt="WorkforceAI" height="60">
+                <div>
+                    <h1 style="margin: 0;">WorkforceAI</h1>
+                    <p class="subtitle" style="margin: 5px 0 0 0;">Nemotron-Powered Workforce Scheduling</p>
+                </div>
+            </div>
+        </header>
+
+        <nav class="main-nav">
+            <button class="nav-btn active" data-view="demand">📊 Demand</button>
+            <button class="nav-btn" data-view="employees">👥 Employees</button>
+            <button class="nav-btn" data-view="rules">📋 Rules</button>
+            <button class="nav-btn" data-view="schedule">📅 Schedule</button>
+            <button class="nav-btn" data-view="audit">🔍 Audit</button>
+        </nav>
+
+        <main class="main-content">
+            <!-- Demand View -->
+            <div id="demand-view" class="view active">
+                <h2>Demand Forecast</h2>
+                <div class="controls">
+                    <select id="store-select">
+                        <option value="store_101">Downtown Main</option>
+                        <option value="store_102">Suburban Plaza</option>
+                        <option value="store_103">Airport Terminal</option>
+                    </select>
+                    <button id="forecast-btn" class="btn-primary">Generate Forecast</button>
+                </div>
+                <div id="demand-table"></div>
+                <canvas id="demand-chart"></canvas>
+                <div id="demand-stats" class="stats-grid"></div>
+            </div>
+
+            <!-- Schedule View -->
+            <div id="schedule-view" class="view">
+                <h2>Weekly Schedule</h2>
+                <div class="controls">
+                    <button id="generate-schedule-btn" class="btn-primary">🚀 Generate Schedule</button>
+                    <button id="explain-btn" class="btn-secondary">💡 Explain</button>
+                    <button id="lock-schedule-btn" class="btn-success">🔒 Lock Schedule</button>
+                </div>
+                <div id="schedule-grid-container">
+                    <div id="schedule-grid"></div>
+                </div>
+                <div id="schedule-metrics" class="metrics-panel"></div>
+            </div>
+
+            <!-- Employees View -->
+            <div id="employees-view" class="view">
+                <h2>Employees</h2>
+                <div id="employees-list" class="employees-container"></div>
+            </div>
+
+            <!-- Rules View -->
+            <div id="rules-view" class="view">
+                <h2>Policy Rules</h2>
+                <div class="controls">
+                    <input type="file" id="policy-upload" accept=".pdf" />
+                    <button id="extract-rules-btn" class="btn-primary">🧠 Extract Rules (Nemotron)</button>
+                </div>
+                <div id="rules-list" class="rules-container"></div>
+            </div>
+
+            <!-- Audit View -->
+            <div id="audit-view" class="view">
+                <h2>Audit Trail</h2>
+                <div id="audit-timeline" class="timeline"></div>
+            </div>
+        </main>
+
+        <footer class="app-footer">
+            <p>Powered by NVIDIA Nemotron + OR-Tools | GTC Golden Ticket Challenge 2026</p>
+        </footer>
+    </div>
+
+    <!-- Modals -->
+    <div id="explain-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h3>Shift Explanation</h3>
+            <div id="explanation-content"></div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <script src="assets/js/api.js"></script>
+    <script src="assets/js/state.js"></script>
+    <script src="assets/js/components/charts.js"></script>
+    <script src="assets/js/components/schedule_grid.js"></script>
+    <script src="assets/js/components/modals.js"></script>
+    <script src="assets/js/views/demand.js"></script>
+    <script src="assets/js/views/employees.js"></script>
+    <script src="assets/js/views/schedule.js"></script>
+    <script src="assets/js/views/rules.js"></script>
+    <script src="assets/js/views/audit.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

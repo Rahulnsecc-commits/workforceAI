@@ -1,0 +1,26 @@
+store_id,name,city,state,hours_weekday,hours_weekend
+store_il_001,PharmaCare IL-1,Chicago,IL,08:00-22:00,09:00-21:00
+store_il_002,PharmaCare IL-2,Springfield,IL,08:00-22:00,09:00-21:00
+store_il_003,PharmaCare IL-3,Naperville,IL,08:00-22:00,09:00-21:00
+store_il_004,PharmaCare IL-4,Peoria,IL,08:00-22:00,09:00-21:00
+store_il_005,PharmaCare IL-5,Rockford,IL,08:00-22:00,09:00-21:00
+store_il_006,PharmaCare IL-6,Chicago,IL,08:00-22:00,09:00-21:00
+store_il_007,PharmaCare IL-7,Springfield,IL,08:00-22:00,09:00-21:00
+store_il_008,PharmaCare IL-8,Naperville,IL,08:00-22:00,09:00-21:00
+store_il_009,PharmaCare IL-9,Peoria,IL,08:00-22:00,09:00-21:00
+store_il_010,PharmaCare IL-10,Rockford,IL,08:00-22:00,09:00-21:00
+store_il_011,PharmaCare IL-11,Chicago,IL,08:00-22:00,09:00-21:00
+store_il_012,PharmaCare IL-12,Springfield,IL,08:00-22:00,09:00-21:00
+store_il_013,PharmaCare IL-13,Naperville,IL,08:00-22:00,09:00-21:00
+store_il_014,PharmaCare IL-14,Peoria,IL,08:00-22:00,09:00-21:00
+store_il_015,PharmaCare IL-15,Rockford,IL,08:00-22:00,09:00-21:00
+store_ca_001,PharmaCare CA-1,Los Angeles,CA,08:00-22:00,09:00-21:00
+store_ca_002,PharmaCare CA-2,San Francisco,CA,08:00-22:00,09:00-21:00
+store_ca_003,PharmaCare CA-3,San Diego,CA,08:00-22:00,09:00-21:00
+store_ca_004,PharmaCare CA-4,Sacramento,CA,08:00-22:00,09:00-21:00
+store_ca_005,PharmaCare CA-5,San Jose,CA,08:00-22:00,09:00-21:00
+store_ca_006,PharmaCare CA-6,Los Angeles,CA,08:00-22:00,09:00-21:00
+store_ca_007,PharmaCare CA-7,San Francisco,CA,08:00-22:00,09:00-21:00
+store_ca_008,PharmaCare CA-8,San Diego,CA,08:00-22:00,09:00-21:00
+store_ca_009,PharmaCare CA-9,Sacramento,CA,08:00-22:00,09:00-21:00
+store_ca_010,PharmaCare CA-10,San Jose,CA,08:00-22:00,09:00-21:00

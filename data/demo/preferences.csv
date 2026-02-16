@@ -1,0 +1,10 @@
+emp_id,week_id,preference_type,details,priority
+emp_001,2026-W07,avoid_shift_type,closing,40
+emp_001,2026-W07,prefer_days_off,"sat,sun",80
+emp_002,2026-W07,prefer_shift_window,"mon-fri,10:00-20:00",60
+emp_003,2026-W07,avoid_shift_type,opening,50
+emp_003,2026-W07,prefer_shift_window,"mon-fri,18:00-23:00",90
+emp_004,2026-W07,prefer_shift_window,"mon-fri,09:00-14:00",100
+emp_004,2026-W07,prefer_days_off,"sat,sun",100
+emp_005,2026-W07,prefer_days_off,"fri,sat,sun",100
+emp_005,2026-W07,max_consecutive_days,4,70

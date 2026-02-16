@@ -1,0 +1,109 @@
+:root {
+    --primary: #76b900;
+    --secondary: #1a1a1a;
+    --accent: #00d4aa;
+    --bg: #0f0f0f;
+    --card-bg: #1a1a1a;
+    --text: #e0e0e0;
+    --border: #333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn-secondary {
+    background: var(--accent);
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-success {
+    background: #28a745;
+    color: white;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Loading spinner */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid var(--border);
+    border-top-color: var(--primary);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Shift selected state */
+.shift.selected {
+    border: 2px solid #fff;
+    box-shadow: 0 0 10px rgba(118, 185, 0, 0.5);
+}
+
+/* Drag states */
+.shift.dragging {
+    opacity: 0.5;
+}
+
+.grid-cell.drag-over {
+    background: rgba(118, 185, 0, 0.2);
+    border: 2px dashed var(--primary);
+}
+
+/* Status indicators */
+.status-success {
+    color: var(--primary);
+}
+
+.status-warning {
+    color: #ffc107;
+}
+
+.status-error {
+    color: #dc3545;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .main-nav {
+        flex-wrap: wrap;
+    }
+    
+    .controls {
+        flex-direction: column;
+    }
+    
+    .schedule-grid {
+        overflow-x: auto;
+    }
+}

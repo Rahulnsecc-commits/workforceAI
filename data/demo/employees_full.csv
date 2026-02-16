@@ -1,0 +1,11 @@
+emp_id,store_id,name,role_primary,skills,employment_type,min_hours_week,max_hours_week,max_hours_day,wage,seniority,status
+emp_0001,store_il_001,Jordan Miller,frontdesk,customer_service;shift_lead,FT,30,40,8,17.42,5,active
+emp_0002,store_il_001,Taylor Smith,rx,rx_certified;customer_service,FT,30,40,10,28.62,9,active
+emp_0003,store_il_001,Avery Garcia,frontdesk,customer_service;shift_lead,PT,10,28,7,18.75,0,active
+emp_0004,store_il_001,Casey Williams,frontdesk,customer_service;shift_lead,PT,10,28,8,18.07,6,active
+emp_0005,store_il_001,Morgan Lee,rx,rx_certified;customer_service,FT,30,40,10,32.15,12,active
+emp_0006,store_il_001,Riley Chen,frontdesk,cashier;customer_service,FT,30,40,8,19.20,3,active
+emp_0007,store_il_001,Jamie Park,frontdesk,cashier;customer_service,PT,10,28,7,16.85,1,active
+emp_0008,store_il_001,Alex Turner,frontdesk,customer_service;stock,PT,10,28,8,17.90,2,active
+emp_0009,store_il_001,Sam Rodriguez,frontdesk,cashier,FT,30,40,8,20.10,7,active
+emp_0010,store_il_001,Drew Anderson,frontdesk,customer_service,PT,10,28,7,15.50,0,active
