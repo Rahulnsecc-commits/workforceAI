@@ -131,7 +131,7 @@ MIT License - see LICENSE file
 This is a GTC demo project. For questions or collaboration:
 - Open an issue
 - Submit a pull request
-- Contact: [your-email]
+- Contact: [rahul.nsec.c@gmail.com]
 
 ## 🏆 GTC Golden Ticket Challenge
 
